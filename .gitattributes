@@ -1,0 +1,4 @@
+# Keep source and documentation portable across Windows, macOS and Linux.
+* text=auto eol=lf
+*.lean text eol=lf
+lean-toolchain text eol=lf

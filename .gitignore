@@ -1,0 +1,14 @@
+# Lake dependencies, compiled Lean objects and local build products
+/lean/.lake/
+*.olean
+*.ilean
+*.olean.*
+*.trace
+*.log
+*.aux
+*.pdf
+*.synctex.gz
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
