@@ -1,6 +1,6 @@
 # On the critical exponent conjecture for the Riesz projection on polytori
 
-Lean 4 formalization accompanying the paper by **Ren Hu and Hua Liu**.
+Lean 4 formalization accompanying the paper by **Ren Hu**.
 
 [Verification guide](docs/verification.md) · [Main statements](lean/Release.lean) · [Citation](CITATION.cff) · [MIT license](LICENSE)
 
@@ -84,10 +84,10 @@ the scope of the results, the reference run and optional kernel replay.
 
 ## Citation and license
 
-Please cite Ren Hu and Hua Liu, *On the critical exponent conjecture for
+Please cite Ren Hu, *On the critical exponent conjecture for
 the Riesz projection on polytori*. When citing the formalization, give
 the version or commit used. [CITATION.cff](CITATION.cff) identifies the
-software and its authors.
+software and its author.
 
 The verification materials are distributed under the [MIT License](LICENSE).
 Mathlib is obtained separately under its own

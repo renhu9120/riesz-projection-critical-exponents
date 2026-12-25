@@ -1,7 +1,7 @@
 # Verification guide
 
 The paper is *On the critical exponent conjecture for the Riesz projection on polytori*
-by Ren Hu and Hua Liu. All declaration names below are relative to the namespace
+by Ren Hu. All declaration names below are relative to the namespace
 `Riesz`. The project uses Lean 4.28.0 and Mathlib v4.28.0.
 
 ## Start with the statement

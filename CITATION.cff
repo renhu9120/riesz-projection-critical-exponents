@@ -1,12 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the paper by Ren Hu and Hua Liu and identify the version of the Lean formalization used."
+message: "Please cite the paper by Ren Hu and identify the version of the Lean formalization used."
 type: software
 title: "On the critical exponent conjecture for the Riesz projection on polytori — Lean verification"
 authors:
   - family-names: Hu
     given-names: Ren
-  - family-names: Liu
-    given-names: Hua
 version: "1.0.0"
 repository-code: "https://github.com/renhu9120/riesz-projection-critical-exponents"
 license: MIT
